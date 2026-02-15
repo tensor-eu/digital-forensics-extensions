@@ -22,7 +22,7 @@ Supported data types include:
 
 Samsung Smart Switch applies different encryption mechanisms depending on the data type. In addition, certain applications apply their own encryption before data is written to the backup (for example, Samsung Health uses additional encryption layers to protect health information).
 
-The Data Extraction Tool includes the required routines to handle these encryption schemes and process the data within a single application, designed for ease of use.
+The Data Extraction Tool implements the required routines to handle these encryption schemes and process the data, all within a single application designed for ease-of-use.
 
 ## Installation
 
