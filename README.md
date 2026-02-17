@@ -17,6 +17,7 @@ Supported data types include:
 - Location data
 - Wi-Fi connection logs
 - User health data recorded by Samsung Health
+- Browser data
 - SMS and WhatsApp messages
 - Images stored on the device
 
